@@ -2,4 +2,4 @@
 - Currently studying M.Sc. Geomatics at Delft University of Technology
 - web portfolio: https://damandogra.github.io/
 
-<img src="koi/koi.gif" width="600" alt="My koi" />
+<!-- <img src="koi/koi.gif" width="600" alt="My koi" /> -->
